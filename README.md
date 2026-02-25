@@ -1,4 +1,4 @@
-# 🏎️ [Your Name] | Embedded Engineering Student
+# 🏎️ Filippo Corsi | Embedded Engineering Student
 
 > **"If you don't know how it works underneath, you don't know how to drive it on top."**
 

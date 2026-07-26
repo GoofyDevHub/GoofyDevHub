@@ -1,20 +1,16 @@
 # 🏎️ Filippo Corsi | Embedded Engineering Student
 
-> **"If you don't know how it works underneath, you don't know how to drive it on top."**
+> **"Driven by curiosity for what happens under the hood."**
 
-Computer Engineering student with a core in Electronics. My mission is **bare-metal**: understanding how every bit moves the hardware. Currently working in the industry with a clear roadmap toward **Embedded Engineering**.
+I am a Computer Engineering undergraduate at Uninettuno, currently working in the tech industry at Arsilicii. My academic and professional path is strongly oriented toward **Embedded Systems**.
 
-### 🛠️ Tech Stack & Focus
-* **Languages:** `C` (Core) | `C++` & `Java` (Learning)
-* **Target:** `STM32` Ecosystem & ARM Cortex-M
-* **Philosophy:** I don't just write code; I document the logic, the architecture, and the implementation details.
+I am deeply interested in how software interacts with hardware at the lowest levels. My current goal is to build a solid foundation, bridging the gap between basic electronics, physics, and low-level computer architecture.
 
-### 📂 What You'll Find Here
-* **Academic Labs:** University implementations analyzed "under the hood".
-* **Embedded Research:** Hands-on projects with registers, interrupts, and peripherals.
-* **Low-Level Docs:** Technical logs on Linux, Git, and professional workflows.
+### 🎯 Current Focus
+Rather than rushing to high-level abstractions, I am taking the time to study bare-metal programming and microcontroller ecosystems. I use this space to explore the embedded domain step by step, focusing on understanding the "why" behind the logic rather than just making things work.
 
----
-**Status:** `while(learning) { code(); documentation++; }`
+### 🛠️ Tech Stack & Foundations
+* **Languages:** `C` (Embedded Focus) | `C++` (Academic)
+* **Domain of Interest:** Embedded Systems, Microcontrollers (e.g., STM32)
+* **Background:** Physics, Electronics, System Architecture
 
-[**LinkedIn**](tuo-link-qui) | [**UnderTheHood Project**](link-al-progetto)

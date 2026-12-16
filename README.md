@@ -11,6 +11,6 @@ Rather than rushing to high-level abstractions, I am taking the time to study ba
 
 ### 🛠️ Tech Stack & Foundations
 * **Languages:** `C` (Embedded Focus) | `C++` (Academic)
-* **Domain of Interest:** Embedded Systems, Microcontrollers (e.g., STM32)
+* **Domain of Interest:** Embedded Systems, Microcontrollers (e.g., STM32, ESP32)
 * **Background:** Physics, Electronics, System Architecture
 
